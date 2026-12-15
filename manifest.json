@@ -1,0 +1,9 @@
+{
+  "name": "CAT Pace — Personal CAT Preparation Tracker",
+  "short_name": "CAT Pace",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#101827",
+  "icons": []
+}
